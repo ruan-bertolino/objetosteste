@@ -1,0 +1,37 @@
+package orientação;
+
+public class livro {
+     private String titulo;
+     private String autor;
+     private boolean String disponivel;
+     
+	 public livro(String titulo, String autor) {	
+		this.titulo = titulo;
+		this.autor = autor;
+		this.disponivel = true;
+	 }
+      public void emprestar() {
+    	  this.disponivel = false; 	  
+      }
+	  public String getDisponivel() {
+		  return disponivel;
+	  }
+	  public void setDisponivel(String disponivel) {
+		  this.disponivel = disponivel;
+	  }
+	  public String getTitulo() {
+		  return Titulo;
+	  }
+	  public void setTitulo(String titulo) {
+		  Titulo = titulo;
+	  }
+	  public String getAutor() {
+		  return autor;
+	  }
+	  public void setAutor(String autor) {
+		  this.autor = autor;
+	  }
+      
+		
+	
+}

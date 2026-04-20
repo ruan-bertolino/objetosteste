@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\Ruan\Desktop\workspace\objetospoo\.metadata\.plugins\org.eclipse.jdt.core
+2970903615.index
+4041451793.index
+1865797976.index
